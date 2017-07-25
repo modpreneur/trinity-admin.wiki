@@ -64,3 +64,19 @@ Administrace se zobrazí na: `http://localhost:8080`
 
 Ikonky pro administraci:
 [materialDesign](https://materialdesignicons.com)
+
+***
+
+### Možnosti stránky:
+
+    {% block title %}
+        Trinity Administration
+    {% endblock %}
+
+    {% block navbar_project_name %}
+        Hot at home
+    {% endblock %}
+
+    {% block navbarTitle %}
+        Basic Css theme
+    {% endblock %}
