@@ -1,5 +1,3 @@
-# Dokumentace V2
-
 Vítejte v dokumentaci pro administraci postavenou na Symfony. Jedná se o bundle, který poskytuje základní styly a layout pro tvorbu administrací. 
 
 Administrace nabízí styly pro:
