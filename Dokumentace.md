@@ -21,7 +21,7 @@ Přidání TrinityAdminBundle do Kernelu:
 
 Vytvoření menu:
 
-   knp.main_menu:
+      knp.main_menu:
         class: Knp\Menu\MenuItem
         factory: ["@trinity.admin.menu_builder", createMainMenu]
         arguments: ["@request_stack"]
@@ -53,3 +53,10 @@ Přidání položek do menu skrze listener:
     }
 
 
+Ukázka administrace:
+
+Administraci lze spustit: 
+
+`htdocs/bin/console server:run localhost:8080 --docroot=htdocs/web/`
+
+Administrace se zobrazí na: `http://localhost:8080`
