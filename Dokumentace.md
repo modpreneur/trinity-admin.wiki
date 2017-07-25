@@ -53,10 +53,16 @@ Přidání položek do menu skrze listener:
     }
 
 
-Ukázka administrace:
+***
+
+### Ukázka administrace:
 
 Administraci lze spustit: 
 
 `htdocs/bin/console server:run localhost:8080 --docroot=htdocs/web/`
 
 Administrace se zobrazí na: `http://localhost:8080`
+
+
+Ikonky pro administraci:
+[materialDesign](https://materialdesignicons.com)
